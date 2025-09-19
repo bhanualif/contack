@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Tracking Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <section class="profile-card">
+      <div class="profile-info">
+        <img src="./images/image-jeremy.png" alt="Jeremy Robson">
+        <div>
+          <p>Report for</p>
+          <h1>Jeremy Robson</h1>
+        </div>
+      </div>
+      <div class="time-options">
+        <button data-time="daily" class="active">Daily</button>
+        <button data-time="weekly">Weekly</button>
+        <button data-time="monthly">Monthly</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards-container">
+      <!-- Cards akan di-generate dari data.json lewat JS -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
